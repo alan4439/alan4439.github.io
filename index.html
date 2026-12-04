@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人人99精品传奇网站 | 经典复古传奇玩法与攻略资讯</title>
+<meta name="description" content="人人99精品传奇网站聚合经典复古传奇玩法解析、职业技能搭配、装备养成攻略与玩家社区动态，为传奇爱好者提供清晰易懂的入门指引与进阶参考。">
+<meta name="keywords" content="人人99精品传奇网站,传奇玩法,复古传奇,传奇攻略,职业技能,装备养成">
+<meta name="author" content="人人99精品传奇网站">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.renren99.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="人人99精品传奇网站 - 经典复古传奇玩法与攻略资讯">
+<meta property="og:description" content="人人99精品传奇网站聚合经典复古传奇玩法解析、职业技能搭配与装备养成攻略。">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#11408f;
+  --brand-soft:#e8f0fe;
+  --accent:#e2a33c;
+  --ink:#16202e;
+  --ink-soft:#455468;
+  --line:#dfe6f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --ok:#1f9d63;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(22,64,143,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.35vw + 14px,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,1.2rem + 2.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,1rem + 1.2vw,1.85rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--max),92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep);white-space:nowrap}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#4c9bff);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;letter-spacing:-1px;
+  box-shadow:0 4px 12px rgba(31,111,235,.35);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:inline-block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;
+  transition:background .18s,color .18s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+nav.main a.active{background:var(--brand);color:#fff}
+.toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.search-box{position:relative;flex:0 0 auto}
+.search-box input{
+  width:14rem;max-width:40vw;padding:.5rem .8rem .5rem 2rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.92rem;
+  transition:border-color .18s,box-shadow .18s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.15);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:.62rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-soft);font-size:1.05rem;pointer-events:none;
+}
+.hint{
+  position:absolute;right:0;top:calc(100% + 6px);background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:.82rem;color:var(--ink-soft);
+  box-shadow:var(--shadow);display:none;white-space:nowrap;z-index:60;
+}
+.hint.show{display:block}
+
+@media (max-width:900px){
+  .footer .row{flex-direction:column;text-align:center}
+  .search-box{order:3;flex:1 1 100%}
+  .search-box input{width:100%;max-width:none}
+}
+@media (max-width:768px){
+  .toggle{display:inline-block}
+  .bar{flex-wrap:wrap;padding-block:.6rem}
+  nav.main{
+    display:none;flex:1 1 100%;margin-left:0;order:4;
+    border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{display:block;padding:.6rem .7rem}
+  .search-box{order:3;flex:1 1 100%}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#eaf1ff;overflow:hidden;
+  background:linear-gradient(120deg,#0d2a5c 0%,#11408f 45%,#1f6feb 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(226,163,60,.35),transparent 42%),
+    radial-gradient(circle at 12% 82%,rgba(76,155,255,.45),transparent 48%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center;padding-block:clamp(2.4rem,5vw,4.2rem)}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);padding:.25rem .8rem;border-radius:999px;
+  font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero h1 span{color:#ffd580}
+.hero .lead{color:#d6e4ff;font-size:clamp(.96rem,.9rem + .35vw,1.08rem);max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.66rem 1.25rem;border-radius:11px;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn.primary{background:var(--accent);color:#2a1c00;box-shadow:0 6px 18px rgba(226,163,60,.4)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(226,163,60,.5)}
+.btn.ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn.ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.22)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.7rem .9rem;font-size:.8rem;
+  background:linear-gradient(transparent,rgba(6,20,45,.85));color:#dbe8ff;
+}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+}
+
+/* ---------- stats ---------- */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-block:1.5rem}
+.stat{text-align:center;padding:.4rem}
+.stat b{display:block;font-size:clamp(1.25rem,1rem + 1vw,1.75rem);color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+@media (max-width:600px){.stats .wrap{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- sections ---------- */
+section.block{padding-block:clamp(2.2rem,4.5vw,3.6rem)}
+section.block:nth-of-type(even){background:#fff}
+.sec-head{max-width:52rem;margin-bottom:1.6rem}
+.sec-head .eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand);
+  text-transform:uppercase;display:block;margin-bottom:.35rem;
+}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.g3,.g2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(22,64,143,.14);border-color:#c8d8f2}
+.card h3{margin-bottom:.4rem;color:var(--brand-deep)}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.tagrow{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.9rem}
+.tag{
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.78rem;font-weight:700;
+  padding:.18rem .6rem;border-radius:999px;border:1px solid #d3e2fb;
+}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(31,111,235,.3)}
+
+/* media card with image */
+.media{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column;
+}
+.media:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(22,64,143,.16)}
+.media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.media .body{padding:1rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column}
+.media .body h3{margin-bottom:.35rem}
+.media .body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.8rem}
+.media .body .more{margin-top:auto;font-weight:700;font-size:.9rem}
+.media .body .more::after{content:" →"}
+
+/* feature list */
+.feature{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+@media (max-width:768px){.feature{grid-template-columns:1fr}}
+.fitem{
+  display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);
+}
+.fitem .ico{
+  flex:none;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f0fe,#d3e2fb);color:var(--brand-deep);font-weight:800;
+}
+.fitem h3{margin-bottom:.25rem;font-size:1.02rem}
+.fitem p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* interaction bar on article */
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);border-radius:999px;padding:.34rem .85rem;
+  font-size:.86rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.on.fav{background:#b0413e;border-color:#b0413e}
+.act:active{transform:scale(.96)}
+
+/* comment */
+.comment-box{margin-top:1.2rem;border-top:1px dashed var(--line);padding-top:1rem}
+.comment-box textarea{
+  width:100%;min-height:5.2rem;resize:vertical;border:1px solid var(--line);
+  border-radius:11px;padding:.7rem .8rem;font:inherit;font-size:.93rem;background:#fbfdff;
+}
+.comment-box textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.14)}
+.comment-list{list-style:none;margin:.9rem 0 0;padding:0;display:grid;gap:.6rem}
+.comment-list li{background:#f7faff;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;color:var(--ink-soft)}
+.comment-list b{color:var(--brand-deep)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;
+  box-shadow:var(--shadow);transition:border-color .18s;
+}
+.faq details[open]{border-color:#bcd3f5}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:34rem;font-size:.92rem}
+th,td{padding:.72rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:800;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f7faff}
+
+/* quote / notice */
+.notice{
+  border-left:4px solid var(--accent);background:#fffaf0;border-radius:0 12px 12px 0;
+  padding:.9rem 1.1rem;color:#5b4a20;font-size:.92rem;margin-top:1.2rem;
+}
+
+/* about band */
+.band{
+  background:linear-gradient(120deg,#11408f,#1f6feb);color:#e9f1ff;border-radius:18px;
+  padding:clamp(1.6rem,3.5vw,2.6rem);box-shadow:0 18px 40px rgba(17,64,143,.28);
+}
+.band h2{color:#fff}
+.band p{color:#d3e3ff}
+.band .grid{gap:.9rem;margin-top:1.2rem}
+.band .card{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);box-shadow:none;color:#eaf2ff}
+.band .card h3{color:#fff}
+.band .card p{color:#d3e3ff}
+
+/* footer */
+footer.site{background:#0e1a2b;color:#b7c6da;padding-block:2.4rem 1.4rem;font-size:.92rem}
+footer.site .row{display:flex;flex-wrap:wrap;gap:1.6rem;justify-content:space-between}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+footer.site a{color:#c9d8ec}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.32rem}
+.copy{
+  margin-top:1.8rem;border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fa3bd;font-size:.85rem;
+}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.5rem);
+  background:#0e1a2b;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,22,40,.55);display:none;place-items:center;
+  padding:1rem;z-index:130;
+}
+.modal.open{display:grid}
+.modal .panel{
+  background:#fff;border-radius:16px;max-width:30rem;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal .panel h3{color:var(--brand-deep);margin-bottom:.5rem}
+.modal .panel p{color:var(--ink-soft);font-size:.92rem}
+.modal .close{margin-top:.6rem}
+
+.backtop{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:all .25s;z-index:100;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark">99</span>人人99精品传奇网站</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#guide">玩法解析</a></li>
+        <li><a href="#classes">职业搭配</a></li>
+        <li><a href="#gear">装备养成</a></li>
+        <li><a href="#schedule">活动日程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input id="siteSearch" type="search" placeholder="搜索攻略关键词…" aria-label="站内搜索攻略关键词" autocomplete="off">
+      <span class="hint" id="searchHint"></span>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="kicker">经典复古 · 稳定体验 · 玩家共建</span>
+        <h1>人人99精品传奇网站</h1>
+        <p class="lead">这里是老玩家与新朋友共同交流的传奇玩法资讯站点。我们围绕复古传奇的经典设定，梳理职业成长路线、装备养成节奏与日常活动安排，用电竞级别的耐心做内容，让每一次上线都更有方向。</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#guide">查看玩法解析</a>
+          <a class="btn ghost" href="#schedule">本周活动日程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="复古传奇游戏场景中玩家组队探索的界面示意图" width="900" height="675" loading="eager">
+        <figcaption>复古场景地图与组队协作，是传奇玩法长期耐玩的核心理由。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>12 年</b><span>玩法内容沉淀</span></div>
+      <div class="stat"><b>3 大</b><span>经典职业体系</span></div>
+      <div class="stat"><b>48 篇</b><span>专题攻略整理</span></div>
+      <div class="stat"><b>每周</b><span>活动日程更新</span></div>
+    </div>
+  </div>
+
+  <!-- GUIDE -->
+  <section class="block" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">玩法解析</span>
+        <h2>从新手村到高级地图的成长脉络</h2>
+        <p>传奇玩法的乐趣，在于把简单的操作打磨成稳定的节奏。人人99精品传奇网站把散落在玩家口中的经验，按阶段整理成可复用的参考路径。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="攻略标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="新手" aria-pressed="false">新手入门</button>
+        <button class="chip" data-tag="打宝" aria-pressed="false">地图打宝</button>
+        <button class="chip" data-tag="团队" aria-pressed="false">团队协作</button>
+        <button class="chip" data-tag="节奏" aria-pressed="false">升级节奏</button>
+      </div>
+
+      <div class="grid g3" id="guideGrid">
+        <article class="card" data-tag="新手">
+          <div class="tagrow"><span class="tag">新手入门</span><span class="tag">基础</span></div>
+          <h3>开局 30 级路线：先把主线走顺</h3>
+          <p>新手阶段不要急着追装备，主线任务提供的经验与基础药品足以支撑到转职节点。此阶段重点熟悉自动寻路、背包整理与技能快捷键三件事，后面会省下大量时间。</p>
+        </article>
+        <article class="card" data-tag="节奏">
+          <div class="tagrow"><span class="tag">升级节奏</span><span class="tag">时间管理</span></div>
+          <h3>日常时段分配：碎片时间也能积累</h3>
+          <p>把每日收益拆成早、中、晚三段：早间做签到与经验领取，中场刷限时副本，晚间集中参与行会活动。合理安排比长时间在线更能稳定积累。</p>
+        </article>
+        <article class="card" data-tag="打宝">
+          <div class="tagrow"><span class="tag">地图打宝</span><span class="tag">路线</span></div>
+          <h3>中级地图循环：三条固定刷怪路线</h3>
+          <p>中级地图怪物密度与刷新速度差异明显，按“入口到深处再折返”的环线走，可以明显减少空跑。沿途顺手清理低血量怪，掉落累积同样可观。</p>
+        </article>
+        <article class="card" data-tag="团队">
+          <div class="tagrow"><span class="tag">团队协作</span><span class="tag">组队</span></div>
+          <h3>三人小队配置：输出的同时也站得住</h3>
+          <p>三人小队的经典思路是一近战承伤、一远程输出、一辅助续航。分工清晰后，地图推进速度与存活率都会提升，遇到精英怪也能从容处理。</p>
+        </article>
+        <article class="card" data-tag="打宝">
+          <div class="tagrow"><span class="tag">地图打宝</span><span class="tag">掉落</span></div>
+          <h3>掉落心理预期：稳定比爆发更重要</h3>
+          <p>长期打宝更看重单位时间的稳定产出。把注意力放在刷新规律与路线效率上，而不是单次运气，长期结果往往更让人满意。</p>
+        </article>
+        <article class="card" data-tag="新手">
+          <div class="tagrow"><span class="tag">新手入门</span><span class="tag">避坑</span></div>
+          <h3>常见误区：别过早追求稀有属性</h3>
+          <p>新手期资源有限，过早投入追求稀有属性会拖慢整体成型。先把等级、技能等级与基础装备补齐，才是效率最高的选择。</p>
+        </article>
+      </div>
+      <p class="notice">搜索与筛选说明：在上方标签或页首搜索框输入「打宝」「职业」等关键词，页面会即时过滤下方卡片，帮助你快速定位需要的攻略内容。</p>
+    </div>
+  </section>
+
+  <!-- CLASSES -->
+  <section class="block" id="classes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">职业搭配</span>
+        <h2>三大经典职业的定位与协作思路</h2>
+        <p>职业没有绝对强弱，关键在于你更愿意承担什么样的位置。以下内容来自长期玩法观察，适合作为选择与搭配的参考，而非唯一答案。</p>
+      </div>
+
+      <div class="grid g3">
+        <div class="card">
+          <h3>战士 · 前排承伤</h3>
+          <p>高生命与近战压制是战士的核心。团队中承担开怪与阻挡的主要职责，装备优先补足防御与命中，等级提升后近身爆发会逐渐显现，适合喜欢稳定推进节奏的玩家。</p>
+        </div>
+        <div class="card">
+          <h3>法师 · 范围输出</h3>
+          <p>法师依靠范围技能清理密集怪群，在组队推进中效率突出。生存能力相对薄弱，走位与技能释放时机需要更多练习，适合偏好操作与节奏感的玩家。</p>
+        </div>
+        <div class="card">
+          <h3>道士 · 持久续航</h3>
+          <p>道士兼具持续治疗与召唤能力，是长时间挂机与续航的可靠选择。团队中负责补给与增益，单人玩法亦有稳定表现，适合习惯耐心经营的玩家。</p>
+        </div>
+      </div>
+
+      <div class="feature" style="margin-top:1.2rem">
+        <div class="fitem">
+          <span class="ico" aria-hidden="true">配</span>
+          <div>
+            <h3>互补优先于重复</h3>
+            <p>组队时优先补齐职业短板，比重复堆叠同一定位更有效。三职业均衡的小队，续航与清怪效率通常都更稳定。</p>
+          </div>
+        </div>
+        <div class="fitem">
+          <span class="ico" aria-hidden="true">练</span>
+          <div>
+            <h3>技能等级先于装备</h3>
+            <p>技能等级带来的收益是线性且稳定的，优先把常用技能提升到位，再考虑装备替换，整体性价比更高。</p>
+          </div>
+        </div>
+        <div class="fitem">
+          <span class="ico" aria-hidden="true">位</span>
+          <div>
+            <h3>站位决定存活</h3>
+            <p>远程职业保持安全距离，近战卡住通道口，是团队推进中最朴素也最有效的原则。</p>
+          </div>
+        </div>
+        <div class="fitem">
+          <span class="ico" aria-hidden="true">时</span>
+          <div>
+            <h3>节奏统一减少损耗</h3>
+            <p>队伍约定统一的推进与休整节奏，可以显著减少药品消耗和意外减员，长期来看非常划算。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEAR -->
+  <section class="block" id="gear">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">装备养成</span>
+        <h2>装备获取与强化的阶段化思路</h2>
+        <p>装备养成不必一步到位。把资源按阶段分配，配合不同地图的产出特点，往往能在相同投入下获得更好的成长曲线。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">装备养成阶段参考表</caption>
+          <thead>
+            <tr><th scope="col">阶段</th><th scope="col">主要目标</th><th scope="col">推荐地图</th><th scope="col">资源重点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>前期</td><td>基础装备成型</td><td>新手村周边</td><td>等级、技能书</td></tr>
+            <tr><td>中期</td><td>属性均衡提升</td><td>中级刷怪区</td><td>强化材料</td></tr>
+            <tr><td>后期</td><td>核心部位突破</td><td>高级地图与副本</td><td>稀有材料</td></tr>
+            <tr><td>长期</td><td>细节优化</td><td>团队活动区域</td><td>属性洗练</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid g2" style="margin-top:1.2rem">
+        <article class="media">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="传奇游戏装备界面与属性面板的示意画面" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>强化节奏：分批投入更稳妥</h3>
+            <p>强化材料来之不易，建议分批投入而非一次性梭哈。先把核心部位拉到阶段性目标，再逐步补齐其他部位，容错空间更大。</p>
+            <span class="more">阅读养成细节</span>
+          </div>
+        </article>
+        <article class="media">
+          <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=70" alt="玩家在复古传奇地图中协作打宝的场景示意图" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>材料来源：稳定产出优先级</h3>
+            <p>日常副本与固定刷怪点的产出更加稳定，适合作为材料主来源。限时活动则作为补充，遇到再投入即可，不必为此打乱日常节奏。</p>
+            <span class="more">查看材料清单</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="block" id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">活动日程</span>
+        <h2>一周玩法安排参考</h2>
+        <p>以下日程按常见活动节奏整理，方便你提前规划时间。具体时段以站内最新公告为准，合理排期比全程在线更能保持长期状态。</p>
+      </div>
+
+      <div class="grid g3">
+        <div class="card">
+          <h3>周一 · 资源整理日</h3>
+          <p>清理背包、整理材料、补齐消耗品。适合把零散物品归类，为本周的刷图与组队做好准备。</p>
+        </div>
+        <div class="card">
+          <h3>周三 · 组队推进日</h3>
+          <p>集中安排三到五人小队推进中级地图，重点清理精英怪并记录刷新规律，产出与经验兼顾。</p>
+        </div>
+        <div class="card">
+          <h3>周五 · 团队活动日</h3>
+          <p>行会协作活动集中期，提前确认站位与分工，减少现场磨合，效率提升非常明显。</p>
+        </div>
+        <div class="card">
+          <h3>周六 · 深度打宝日</h3>
+          <p>时间相对充裕，适合安排长线地图循环。建议准备充足药品，按既定路线稳定推进。</p>
+        </div>
+        <div class="card">
+          <h3>周日 · 复盘与调整</h3>
+          <p>回顾本周装备与技能进度，决定下周资源投入方向，避免重复浪费。</p>
+        </div>
+        <div class="card">
+          <h3>每日 · 短时任务</h3>
+          <p>签到、经验领取与限时副本用时较短，适合在碎片时间完成，长期累积效果可观。</p>
+        </div>
+      </div>
+
+      <div class="actions" data-article="schedule">
+        <button class="act like" type="button" aria-pressed="false">👍 有用 <span class="num">236</span></button>
+        <button class="act fav" type="button" aria-pressed="false">☆ 收藏日程</button>
+        <button class="act copy" type="button">🔗 复制链接</button>
+        <button class="act share" type="button">📤 分享提示</button>
+        <button class="act report" type="button">⚑ 内容反馈</button>
+      </div>
+
+      <div class="comment-box">
+        <h3>玩家讨论</h3>
+        <textarea id="commentInput" placeholder="说说你的排期习惯或本周目标…" aria-label="发表评论内容"></textarea>
+        <div class="actions">
+          <button class="act" id="commentBtn" type="button">发表评论</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><b>夜行法师</b>：把周三和周六固定下来后，装备进度明显稳定了，推荐试试。</li>
+          <li><b>老兵阿诚</b>：周五活动前先确认站位真的很重要，能省下不少药品。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT + values -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="band">
+        <h2>关于人人99精品传奇网站</h2>
+        <p>我们是一个专注于经典复古传奇玩法的资讯整理站点，坚持把复杂机制拆成清晰的步骤，把玩家经验沉淀为可查可用的内容。所有攻略均以长期体验为基础，强调节奏、协作与稳定成长。</p>
+        <div class="grid g3">
+          <div class="card">
+            <h3>内容态度</h3>
+            <p>不夸大收益，不制造焦虑。每条建议都尽量给出适用阶段与前置条件，方便读者自行判断。</p>
+          </div>
+          <div class="card">
+            <h3>更新机制</h3>
+            <p>攻略随玩法节奏定期复盘，发现偏差会及时修订，并保留修订说明。</p>
+          </div>
+          <div class="card">
+            <h3>社区共建</h3>
+            <p>欢迎玩家在讨论区补充经验，合理的观察会被整理进后续的专题内容中。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>新玩家最常问的几件事</h2>
+        <p>点击问题即可展开查看回答，内容会随玩法节奏持续补充。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>新手应该先选哪个职业？</summary>
+          <p>如果偏好稳定推进与承伤，战士更直观；追求清怪效率可以尝试法师；希望长时间在线且有续航保障，道士会更省心。建议按自己的在线时长与操作习惯选择。</p>
+        </details>
+        <details>
+          <summary>每天上线时间不多，还能跟上进度吗？</summary>
+          <p>可以。把签到、经验领取与限时副本放在碎片时间完成，再固定一个集中刷图时段，进度同样能稳步推进。关键是保持节奏一致，而不是单次长时间在线。</p>
+        </details>
+        <details>
+          <summary>装备强化应该一次性投入吗？</summary>
+          <p>不建议。分批投入能保留容错空间，先把核心部位提升到阶段性目标，再逐步补齐其他部位，长期来看更稳妥。</p>
+        </details>
+        <details>
+          <summary>组队时职业重复会有问题吗？</summary>
+          <p>重复职业并非不可行，但互补配置通常更稳。若队伍已有两名远程输出，可考虑补充前排或续航位置，以提升整体容错。</p>
+        </details>
+        <details>
+          <summary>地图打宝为什么要走固定路线？</summary>
+          <p>固定路线能减少空跑与重复清理，让单位时间的有效产出更高。长期坚持后，你会更容易掌握刷新节奏与路线取舍。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <h3>人人99精品传奇网站</h3>
+        <p style="margin:0;max-width:22rem">经典复古传奇玩法解析、职业搭配与装备养成参考，为长期玩家提供稳定可查的内容支持。</p>
+      </div>
+      <div>
+        <h3>内容入口</h3>
+        <ul>
+          <li><a href="#guide">玩法解析</a></li>
+          <li><a href="#classes">职业搭配</a></li>
+          <li><a href="#gear">装备养成</a></li>
+          <li><a href="#schedule">活动日程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>交流与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#schedule">玩家讨论</a></li>
+          <li><a href="#about">关于本站</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 人人99精品传奇网站 · 内容仅供玩法参考</span>
+      <span>本站为玩家资讯整理站点，与具体服务运营方无关</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="panel">
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>感谢你对内容质量的关注。请简单描述你发现的问题，我们会尽快复核并修订相关段落。</p>
+    <textarea id="reportText" style="width:100%;min-height:5rem;border:1px solid #dfe6f0;border-radius:11px;padding:.7rem;font:inherit" placeholder="例如：某段装备建议与当前阶段不符…"></textarea>
+    <div class="actions">
+      <button class="act" id="reportSend" type="button">提交反馈</button>
+      <button class="act close" type="button" id="reportClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 120, current = navLinks[0];
+    navLinks.forEach(function(a){
+      var id = a.getAttribute('href');
+      if(id && id.charAt(0) === '#'){
+        var t = document.querySelector(id);
+        if(t && t.offsetTop <= y) current = a;
+      }
+    });
+    navLinks.forEach(function(a){ a.classList.toggle('active', a === current); });
+  }, {passive:true});
+
+  /* 搜索过滤与提示 */
+  var search = document.getElementById('siteSearch');
+  var hint = document.getElementById('searchHint');
+  var grid = document.getElementById('guideGrid');
+  function filterCards(kw){
+    kw = (kw || '').trim();
+    var cards = grid.querySelectorAll('.card');
+    var shown = 0;
+    cards.forEach(function(c){
+      var txt = c.textContent + ' ' + (c.getAttribute('data-tag') || '');
+      var hit = !kw || txt.indexOf(kw) > -1;
+      c.style.display = hit ? '' : 'none';
+      if(hit) shown++;
+    });
+    if(kw){
+      hint.textContent = '匹配到 ' + shown + ' 条攻略';
+      hint.classList.add('show');
+    } else {
+      hint.classList.remove('show');
+    }
+  }
+  var timer;
+  search.addEventListener('input', function(){
+    clearTimeout(timer);
+    var v = search.value;
+    timer = setTimeout(function(){ filterCards(v); }, 200);
+  });
+  search.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      filterCards(search.value);
+      var g = document.getElementById('guide');
+      if(g) g.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  });
+
+  /* 标签筛选 */
+  var tagsMap = {'全部': null, '新手': '新手', '打宝': '打宝', '团队': '团队', '节奏': '节奏'};
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('.chip').forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var val = chip.getAttribute('data-tag');
+      grid.querySelectorAll('.card').forEach(function(c){
+        var t = c.getAttribute('data-tag') || '';
+        c.style.display = (val === '全部' || t === val) ? '' : 'none';
+      });
+      search.value = '';
+      hint.textContent = '已筛选：' + val;
+      hint.classList.add('show');
+      setTimeout(function(){ hint.classList.remove('show'); }, 1800);
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 / 收藏 / 复制 / 分享 / 举报 */
+  document.querySelectorAll('.actions[data-article]').forEach(function(box){
+    box.querySelectorAll('.act').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        if(btn.classList.contains('like')){
+          var numEl = btn.querySelector('.num');
+          var n = parseInt(numEl.textContent, 10);
+          var on = btn.classList.toggle('on');
+          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+          numEl.textContent = on ? n + 1 : n;
+          showToast(on ? '已标记为有用，感谢反馈' : '已取消标记');
+        } else if(btn.classList.contains('fav')){
+          var on2 = btn.classList.toggle('on');
+          btn.setAttribute('aria-pressed', on2 ? 'true' : 'false');
+          btn.textContent = on2 ? '★ 已收藏' : '☆ 收藏日程';
+          showToast(on2 ? '已收藏到本地' : '已取消收藏');
+        } else if(btn.classList.contains('copy')){
+          var url = window.location.href;
+          if(navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('浏览器未授权复制，请手动复制地址栏链接'); });
+          } else {
+            showToast('请手动复制地址栏链接分享给好友');
+          }
+        } else if(btn.classList.contains('share')){
+          if(navigator.share){
+            navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+          } else {
+            showToast('可复制地址栏链接，分享给好友一起查看');
+          }
+        } else if(btn.classList.contains('report')){
+          var modal = document.getElementById('reportModal');
+          modal.classList.add('open');
+        }
+      });
+    });
+  });
+
+  /* 评论 */
+  var cBtn = document.getElementById('commentBtn');
+  var cInput = document.getElementById('commentInput');
+  var cList = document.getElementById('commentList');
+  cBtn.addEventListener('click', function(){
+    var v = cInput.value.trim();
+    if(!v){ showToast('请输入评论内容'); cInput.focus(); return; }
+    if(v.length > 180){ v = v.slice(0,180); }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '我';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode('：' + v));
+    cList.insertBefore(li, cList.firstChild);
+    cInput.value = '';
+    showToast('评论已发布');
+  });
+
+  /* 反馈弹窗 */
+  var report = document.getElementById('reportModal');
+  document.getElementById('reportClose').addEventListener('click', function(){ report.classList.remove('open'); });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var t = document.getElementById('reportText').value.trim();
+    report.classList.remove('open');
+    document.getElementById('reportText').value = '';
+    showToast(t ? '反馈已提交，感谢你的补充' : '已记录，欢迎随时补充细节');
+  });
+  report.addEventListener('click', function(e){ if(e.target === report) report.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') report.classList.remove('open'); });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "人人99精品传奇网站",
+      "url": "https://www.renren99.example/",
+      "description": "人人99精品传奇网站聚合经典复古传奇玩法解析、职业技能搭配、装备养成攻略与玩家社区动态。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.renren99.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "人人99精品传奇网站",
+      "url": "https://www.renren99.example/",
+      "description": "专注于经典复古传奇玩法内容整理的资讯站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "新手应该先选哪个职业？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "偏好稳定推进与承伤可选战士；追求清怪效率可尝试法师；希望长时间在线且有续航保障，道士更省心。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "每天上线时间不多，还能跟上进度吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "把签到、经验领取与限时副本放在碎片时间完成，再固定一个集中刷图时段，进度同样能稳步推进。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "装备强化应该一次性投入吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不建议。分批投入能保留容错空间，先把核心部位提升到阶段性目标，再逐步补齐其他部位。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
